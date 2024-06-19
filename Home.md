@@ -6,7 +6,7 @@ Aqui estão algumas anotações feitas referentes a estudos, palestras e documen
 
 ## Conteúdo
 
-[Kotlin](#kotlin)   
+[Kotlin](Kotlin)   
 [Android](#android)  
 
 
