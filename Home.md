@@ -8,8 +8,3 @@ Aqui estão algumas anotações feitas referentes a estudos, palestras e documen
 
 [Kotlin](Kotlin)   
 [Android](#android)  
-
-
-## Referências
-
-- [Kotlin org](https://kotlinlang.org/)
