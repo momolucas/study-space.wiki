@@ -1,8 +1,6 @@
-# Home Page
+## Wellcome
 
-## Bem vindo
-
-Aqui estão algumas anotações feitas referentes a estudos, palestras e documentações.
+Hera are some of my studies notes and documentations. 
 
 ## Conteúdo
 
