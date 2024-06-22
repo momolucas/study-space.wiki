@@ -3,4 +3,4 @@
 
 ## References 
 - [Kotlin org](https://kotlinlang.org/)
-- [Samples Kotlin in action booke](https://www.manning.com/books/kotlin-in-action)
+- [Samples Kotlin in action book](https://www.manning.com/books/kotlin-in-action)
