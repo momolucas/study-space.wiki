@@ -1,8 +1,8 @@
-## Wellcome
+## Wellcome :tada:
 
-Hera are some of my studies notes and documentations. 
+Here are some of my study notes and documentation. 
 
 ## Conteúdo
 
-[Kotlin](Kotlin)   
-[Android](#android)  
+[Kotlin 👨🏻‍💻](Kotlin)   
+[Android 👽](#android)  
