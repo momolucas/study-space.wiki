@@ -2,7 +2,7 @@
 The Gradle Version Catalogs is a new resouce introduced in Gradle 7.0+ to make mananing project dependencies easier. This resource allows you to define and centralize all dependency versions, plugins and other properties in the same place, faciliting the manangement and updating o dependencies in the project.
 
 ### Requirements
-1 - At least Gradle 7.0 or higher
+1 - At least Gradle 7.0 or higher<br>
 2 - At least Kotlin 1.3.72 ou higher (minimum version to be compatible with Gradle 7.0)
 
 ### Benefits
