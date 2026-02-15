@@ -322,6 +322,21 @@ val fourthRoot = numero.pow(1.0 / 4.0)
 println("A raiz quarta de $numero é $raizQuarta")
 ```
 
+## Static Program Analysis Tools
+
+### Ktlint
+| Command | Action | When to use |
+| :--- | :--- | :--- |
+| `./gradlew ktlintCheck` | **Scans** code for style violations. | Before pushing code or in CI/CD. |
+| `./gradlew ktlintFormat` | **Fixes** style errors automatically. | When you have "messy" code layout. |
+
+### Lint
+| Command | Action | When to use |
+| :--- | :--- | :--- |
+| `./gradlew lint` | Runs full analysis on **all** variants. | For a complete project health check. |
+| `./gradlew lintDebug` | Runs analysis on the **debug** build. | During daily development (faster). |
+| `./gradlew lintRelease` | Runs analysis on the **release** build. | Before publishing the app to the store. |
+
 ## References 
 - [Kotlin org](https://kotlinlang.org/)
 - [Samples Kotlin in action book](https://www.manning.com/books/kotlin-in-action)
