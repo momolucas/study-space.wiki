@@ -207,12 +207,8 @@ Jemerov, Dmitry; Isakova, Svetlana. Kotlin em ação (Portuguese Edition) (p. 75
 #### Comparable:
 
 ## Kotlin standard library
-#### Ordering:
-##### Natural:
-
 ### Collections
-#### `setOf()`
-It is a function that creates a collection of elements that does not allow duplicates and does not maintain a specific order of elements. It can be used to create a collection of read-only objects.
+#### `setOf()`: It is a function that creates a collection of elements that does not allow duplicates and does not maintain a specific order of elements. It can be used to create a collection of read-only objects.
 ```kotlin
 val emptySet = setOf<Int>()
 println(emptySet)                                   // Output: []
@@ -226,7 +222,14 @@ println(mixedSet)                                   // Output: [1, 2, 3, 4, 5]
 val mixedTypeSet = setOf(1, "Kotlin", 3.14, true)
 println(mixedTypeSet)                               // Output: [1, Kotlin, 3.14, true]
 ```
-[more about set]("https://kotlinlang.org/docs/set-operations.html")
+
+### Operator and Operations
+#### `filter{}`: Filter creates a loop. It looks at every single character/item one by one and decides whether to keep it or throw it away based on the rule inside the curly braces { }
+```kotlin
+val numbersMap = mapOf("key1" to 1, "key2" to 2, "key3" to 3, "key11" to 11)
+val filteredMap = numbersMap.filter { (key, value) -> key.endsWith("1") && value > 10}
+println(filteredMap)
+```
 
 ### Library bases
 
